@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "Lost my calculator in library",
+    "description": "I left it yesterday afternoon in the reading section.",
+    "author": "Ravi Kumar",
+    "college": "abvgiet.ac.in",
+    "answers": [
+      { "id": 1, "author": "Sneha", "text": "Check at the library counter." }
+    ],
+    "solved": false
+  },
+  {
+    "id": 2,
+    "title": "Looking for a roommate near campus",
+    "description": "I need a roommate for 2BHK flat near Pragatinagar.",
+    "author": "Anjali Singh",
+    "college": "abvgiet.ac.in",
+    "answers": [
+      { "id": 1, "author": "Rahul", "text": "I’m also looking, let’s connect." }
+    ],
+    "solved": false
+  },
+  {
+    "id": 3,
+    "title": "Need help with DBMS assignment",
+    "description": "Can someone share notes on relational algebra?",
+    "author": "Arjun Mehta",
+    "college": "hpu.edu",
+    "answers": [
+      { "id": 1, "author": "Priya", "text": "I can share my notes." }
+    ],
+    "solved": true
+  }
+]
